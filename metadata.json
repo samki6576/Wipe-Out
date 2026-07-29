@@ -1,0 +1,6 @@
+{
+  "name": "Wipeout: Tactical Math",
+  "description": "An arcade-style tactical math game where players purge corrupted place value digit sectors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
