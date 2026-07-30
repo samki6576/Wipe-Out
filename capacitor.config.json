@@ -1,0 +1,6 @@
+{
+  "appId": "com.samki.wipeout",
+  "appName": "Wipeout",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
